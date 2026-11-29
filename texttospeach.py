@@ -2,10 +2,14 @@
 
 import pyttsx3
 
+engine = pyttsx3.init()
+
+engine.setProperty('rate', 150)
+engine.setProperty('volume', 3.0)
+
+
 def tts(text):
-	tts = pyttsx3.init()
 	print(text)
-	tts.say("Hello world")
-	tts.say(text)
-	tts.runAndWait()
+	engine.say(text)
+	engine.runAndWait()
 
