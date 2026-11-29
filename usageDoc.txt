@@ -23,7 +23,7 @@ activate the .venv
 install all the requirements from requirements.txt
 	pip install -r requirements.txt
 
-enter python3 main.py or ./main.py
+enter python3 main.py
 
 ## 3. Usage
 tap a nfc Tag on the Reader
