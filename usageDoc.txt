@@ -1,0 +1,37 @@
+# How to Use the Project
+
+## 1. Requirements (HARDWARE)
+- Monitor 
+- Mouse and Keyboard
+- Raspberry Pi 5
+- Speakers
+- HDMI cabel for the Raspberry
+- PN532 (NFC- Reader) 
+## 1.1 Requirements (SOFTWARE)
+- Python 3.13.5
+- SSH connection to the Raspberry Pi
+
+
+## 2. How to start my project
+Open the CMD 
+enter ssh username@IPFromTheRasp
+enter your password
+
+navigate to the project folder
+activate the .venv 
+ 
+install all the requirements from requirements.txt
+	pip install -r requirements.txt
+
+enter python3 main.py or ./main.py
+
+## 3. Usage
+tap a nfc Tag on the Reader
+an action should take place:
+## 3.1 Available functions
+- TTS 
+- Opening an url
+
+## 4 currently working on
+- Opening a pictures, videos and music files from a local source
+- designing a case for the hardware setup
